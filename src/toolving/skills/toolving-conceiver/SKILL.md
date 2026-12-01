@@ -247,6 +247,8 @@ Every API error raises `toolving.ConceiverAPIError` with `status`, `code`, `retr
 | `UNAUTHORIZED` (401) | Ask the user for a new key. |
 | `INSTANCE_INACTIVE` (409) | The instance retired: `client.create()` a new one. |
 | `RUNTIME_OPERATION_REJECTED` (422) | Failed for good, nothing charged: change the input or skip it. |
+| `MODEL_SIZE_LIMIT_REACHED` (409) | That model is at its maximum size; nothing applied or charged. Continue with a new model. |
+| `STORAGE_UPGRADE_REQUIRED` (402) | Account storage is full or off: tell the user, then repeat with the same `key`. |
 | `INVALID_REQUEST` (422) | Fix the input (questions and answers are single lines). |
 
 Full reference: `{TOOLVING_API_URL}/docs/sdk`, teaching guide: `{TOOLVING_API_URL}/docs/teaching`.
